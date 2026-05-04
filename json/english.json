@@ -1,0 +1,382 @@
+[
+    {
+        "word_id": 1,
+        "text": "computer",
+        "coordinates": {
+            "x": 44,
+            "y": 2,
+            "width": 144,
+            "height": 41
+        }
+    },
+    {
+        "word_id": 2,
+        "text": "i$",
+        "coordinates": {
+            "x": 202,
+            "y": 4,
+            "width": 26,
+            "height": 24
+        }
+    },
+    {
+        "word_id": 3,
+        "text": "general PUrpose device",
+        "coordinates": {
+            "x": 276,
+            "y": 1,
+            "width": 262,
+            "height": 33
+        }
+    },
+    {
+        "word_id": 4,
+        "text": "be   Programmed",
+        "coordinates": {
+            "x": 132,
+            "y": 42,
+            "width": 186,
+            "height": 33
+        }
+    },
+    {
+        "word_id": 5,
+        "text": "car",
+        "coordinates": {
+            "x": 383,
+            "y": 47,
+            "width": 46,
+            "height": 18
+        }
+    },
+    {
+        "word_id": 6,
+        "text": "Out",
+        "coordinates": {
+            "x": 454,
+            "y": 36,
+            "width": 46,
+            "height": 26
+        }
+    },
+    {
+        "word_id": 7,
+        "text": "set  of",
+        "coordinates": {
+            "x": 12,
+            "y": 70,
+            "width": 76,
+            "height": 32
+        }
+    },
+    {
+        "word_id": 8,
+        "text": "logi cal",
+        "coordinates": {
+            "x": 292,
+            "y": 72,
+            "width": 76,
+            "height": 32
+        }
+    },
+    {
+        "word_id": 9,
+        "text": "operations",
+        "coordinates": {
+            "x": 381,
+            "y": 67,
+            "width": 127,
+            "height": 39
+        }
+    },
+    {
+        "word_id": 10,
+        "text": "automaticly  Since",
+        "coordinates": {
+            "x": 7,
+            "y": 105,
+            "width": 221,
+            "height": 44
+        }
+    },
+    {
+        "word_id": 11,
+        "text": "sequence",
+        "coordinates": {
+            "x": 270,
+            "y": 114,
+            "width": 110,
+            "height": 26
+        }
+    },
+    {
+        "word_id": 12,
+        "text": "0 f   operalion",
+        "coordinates": {
+            "x": 393,
+            "y": 107,
+            "width": 147,
+            "height": 37
+        }
+    },
+    {
+        "word_id": 13,
+        "text": "pe",
+        "coordinates": {
+            "x": 75,
+            "y": 153,
+            "width": 34,
+            "height": 20
+        }
+    },
+    {
+        "word_id": 14,
+        "text": "changed",
+        "coordinates": {
+            "x": 128,
+            "y": 146,
+            "width": 106,
+            "height": 44
+        }
+    },
+    {
+        "word_id": 15,
+        "text": "The",
+        "coordinates": {
+            "x": 248,
+            "y": 148,
+            "width": 48,
+            "height": 26
+        }
+    },
+    {
+        "word_id": 16,
+        "text": "computer",
+        "coordinates": {
+            "x": 301,
+            "y": 144,
+            "width": 121,
+            "height": 41
+        }
+    },
+    {
+        "word_id": 17,
+        "text": "Ca",
+        "coordinates": {
+            "x": 431,
+            "y": 155,
+            "width": 46,
+            "height": 16
+        }
+    },
+    {
+        "word_id": 18,
+        "text": "serve",
+        "coordinates": {
+            "x": 484,
+            "y": 144,
+            "width": 56,
+            "height": 26
+        }
+    },
+    {
+        "word_id": 19,
+        "text": "more",
+        "coordinates": {
+            "x": 9,
+            "y": 187,
+            "width": 62,
+            "height": 20
+        }
+    },
+    {
+        "word_id": 20,
+        "text": "of  Problem",
+        "coordinates": {
+            "x": 274,
+            "y": 180,
+            "width": 128,
+            "height": 32
+        }
+    },
+    {
+        "word_id": 21,
+        "text": "The",
+        "coordinates": {
+            "x": 6,
+            "y": 220,
+            "width": 51,
+            "height": 28
+        }
+    },
+    {
+        "word_id": 22,
+        "text": "first",
+        "coordinates": {
+            "x": 69,
+            "y": 217,
+            "width": 62,
+            "height": 36
+        }
+    },
+    {
+        "word_id": 23,
+        "text": "us",
+        "coordinates": {
+            "x": 141,
+            "y": 227,
+            "width": 38,
+            "height": 20
+        }
+    },
+    {
+        "word_id": 24,
+        "text": "0 |",
+        "coordinates": {
+            "x": 185,
+            "y": 217,
+            "width": 36,
+            "height": 36
+        }
+    },
+    {
+        "word_id": 25,
+        "text": "The   word",
+        "coordinates": {
+            "x": 236,
+            "y": 220,
+            "width": 117,
+            "height": 31
+        }
+    },
+    {
+        "word_id": 26,
+        "text": "computer",
+        "coordinates": {
+            "x": 361,
+            "y": 215,
+            "width": 113,
+            "height": 44
+        }
+    },
+    {
+        "word_id": 27,
+        "text": "recorded",
+        "coordinates": {
+            "x": 12,
+            "y": 260,
+            "width": 104,
+            "height": 26
+        }
+    },
+    {
+        "word_id": 28,
+        "text": "0",
+        "coordinates": {
+            "x": 149,
+            "y": 265,
+            "width": 24,
+            "height": 20
+        }
+    },
+    {
+        "word_id": 29,
+        "text": "The",
+        "coordinates": {
+            "x": 249,
+            "y": 251,
+            "width": 59,
+            "height": 39
+        }
+    },
+    {
+        "word_id": 30,
+        "text": "first",
+        "coordinates": {
+            "x": 318,
+            "y": 254,
+            "width": 62,
+            "height": 32
+        }
+    },
+    {
+        "word_id": 31,
+        "text": "Com",
+        "coordinates": {
+            "x": 393,
+            "y": 263,
+            "width": 46,
+            "height": 18
+        }
+    },
+    {
+        "word_id": 32,
+        "text": "put",
+        "coordinates": {
+            "x": 436,
+            "y": 256,
+            "width": 74,
+            "height": 32
+        }
+    },
+    {
+        "word_id": 33,
+        "text": "were",
+        "coordinates": {
+            "x": 134,
+            "y": 300,
+            "width": 66,
+            "height": 24
+        }
+    },
+    {
+        "word_id": 34,
+        "text": "con ceived",
+        "coordinates": {
+            "x": 216,
+            "y": 290,
+            "width": 124,
+            "height": 38
+        }
+    },
+    {
+        "word_id": 35,
+        "text": "of",
+        "coordinates": {
+            "x": 352,
+            "y": 288,
+            "width": 32,
+            "height": 34
+        }
+    },
+    {
+        "word_id": 36,
+        "text": "in The",
+        "coordinates": {
+            "x": 396,
+            "y": 292,
+            "width": 84,
+            "height": 28
+        }
+    },
+    {
+        "word_id": 37,
+        "text": "nineteenth",
+        "coordinates": {
+            "x": 5,
+            "y": 324,
+            "width": 124,
+            "height": 39
+        }
+    },
+    {
+        "word_id": 38,
+        "text": "than",
+        "coordinates": {
+            "x": 74,
+            "y": 177,
+            "width": 62,
+            "height": 35
+        }
+    }
+]

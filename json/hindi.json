@@ -1,0 +1,82 @@
+[
+    {
+        "word_id": 1,
+        "text": "पाकिस्तान का अंदरूनी मामला हैभारत से बातचीत",
+        "coordinates": {
+            "x": 26,
+            "y": 46,
+            "width": 384,
+            "height": 29
+        }
+    },
+    {
+        "word_id": 2,
+        "text": "रक्षा बजट में बढ़ोतरी को संभावना",
+        "coordinates": {
+            "x": 27,
+            "y": 75,
+            "width": 396,
+            "height": 43
+        }
+    },
+    {
+        "word_id": 3,
+        "text": "करने लगे हैं कर्मचारियों से ऐसे सवाल",
+        "coordinates": {
+            "x": 21,
+            "y": 123,
+            "width": 442,
+            "height": 42
+        }
+    },
+    {
+        "word_id": 4,
+        "text": "लगे हैं",
+        "coordinates": {
+            "x": 533,
+            "y": 125,
+            "width": 78,
+            "height": 38
+        }
+    },
+    {
+        "word_id": 5,
+        "text": "यूनान",
+        "coordinates": {
+            "x": 19,
+            "y": 175,
+            "width": 106,
+            "height": 51
+        }
+    },
+    {
+        "word_id": 6,
+        "text": "को देवी गाया के",
+        "coordinates": {
+            "x": 274,
+            "y": 170,
+            "width": 266,
+            "height": 53
+        }
+    },
+    {
+        "word_id": 7,
+        "text": "पूछने",
+        "coordinates": {
+            "x": 461,
+            "y": 122,
+            "width": 72,
+            "height": 45
+        }
+    },
+    {
+        "word_id": 8,
+        "text": "पृथ्वी",
+        "coordinates": {
+            "x": 179,
+            "y": 163,
+            "width": 99,
+            "height": 71
+        }
+    }
+]

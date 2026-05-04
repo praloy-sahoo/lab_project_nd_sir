@@ -1,0 +1,202 @@
+[
+    {
+        "word_id": 1,
+        "text": "গেকে যে",
+        "coordinates": {
+            "x": 1109,
+            "y": 510,
+            "width": 337,
+            "height": 105
+        }
+    },
+    {
+        "word_id": 2,
+        "text": "সালো",
+        "coordinates": {
+            "x": 174,
+            "y": 546,
+            "width": 293,
+            "height": 139
+        }
+    },
+    {
+        "word_id": 3,
+        "text": "সৃথবাতে",
+        "coordinates": {
+            "x": 754,
+            "y": 587,
+            "width": 335,
+            "height": 116
+        }
+    },
+    {
+        "word_id": 4,
+        "text": "তার",
+        "coordinates": {
+            "x": 1316,
+            "y": 653,
+            "width": 165,
+            "height": 125
+        }
+    },
+    {
+        "word_id": 5,
+        "text": "অদৃষ্ম্য",
+        "coordinates": {
+            "x": 1107,
+            "y": 875,
+            "width": 261,
+            "height": 111
+        }
+    },
+    {
+        "word_id": 6,
+        "text": "আলোও",
+        "coordinates": {
+            "x": 118,
+            "y": 925,
+            "width": 333,
+            "height": 121
+        }
+    },
+    {
+        "word_id": 7,
+        "text": "|",
+        "coordinates": {
+            "x": 969,
+            "y": 1037,
+            "width": 38,
+            "height": 56
+        }
+    },
+    {
+        "word_id": 8,
+        "text": "যে",
+        "coordinates": {
+            "x": 386,
+            "y": 1202,
+            "width": 148,
+            "height": 100
+        }
+    },
+    {
+        "word_id": 9,
+        "text": "অনেক স্মাণ আড়ে",
+        "coordinates": {
+            "x": 294,
+            "y": 1314,
+            "width": 891,
+            "height": 161
+        }
+    },
+    {
+        "word_id": 10,
+        "text": "স্সে",
+        "coordinates": {
+            "x": 484,
+            "y": 569,
+            "width": 246,
+            "height": 115
+        }
+    },
+    {
+        "word_id": 11,
+        "text": "সড়ে",
+        "coordinates": {
+            "x": 1100,
+            "y": 623,
+            "width": 212,
+            "height": 134
+        }
+    },
+    {
+        "word_id": 12,
+        "text": "সসবঢুকু",
+        "coordinates": {
+            "x": 141,
+            "y": 659,
+            "width": 298,
+            "height": 146
+        }
+    },
+    {
+        "word_id": 13,
+        "text": "আম্সাদেে",
+        "coordinates": {
+            "x": 442,
+            "y": 689,
+            "width": 376,
+            "height": 147
+        }
+    },
+    {
+        "word_id": 14,
+        "text": "দমনের",
+        "coordinates": {
+            "x": 1079,
+            "y": 729,
+            "width": 311,
+            "height": 154
+        }
+    },
+    {
+        "word_id": 15,
+        "text": "না ,",
+        "coordinates": {
+            "x": 917,
+            "y": 848,
+            "width": 199,
+            "height": 139
+        }
+    },
+    {
+        "word_id": 16,
+        "text": "পকতু_",
+        "coordinates": {
+            "x": 420,
+            "y": 903,
+            "width": 283,
+            "height": 220
+        }
+    },
+    {
+        "word_id": 17,
+        "text": "দম্সনের",
+        "coordinates": {
+            "x": 1008,
+            "y": 970,
+            "width": 331,
+            "height": 184
+        }
+    },
+    {
+        "word_id": 18,
+        "text": "আলো",
+        "coordinates": {
+            "x": 72,
+            "y": 1161,
+            "width": 303,
+            "height": 152
+        }
+    },
+    {
+        "word_id": 19,
+        "text": "নীদের",
+        "coordinates": {
+            "x": 1037,
+            "y": 1191,
+            "width": 258,
+            "height": 181
+        }
+    },
+    {
+        "word_id": 20,
+        "text": "তার",
+        "coordinates": {
+            "x": 62,
+            "y": 1289,
+            "width": 220,
+            "height": 151
+        }
+    }
+]
